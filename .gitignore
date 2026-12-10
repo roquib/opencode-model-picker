@@ -12,3 +12,7 @@
 .idea/
 *.orig
 *.rej
+
+# backup safety ignores (Omarchy migration)
+node_modules/
+docs/book/
